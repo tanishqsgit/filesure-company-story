@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Company story · FileSure</title
+  ><link rel="icon" type="image/svg+xml" href="favicon.svg" /><link rel="stylesheet" href="style.css" />
+  <meta
+    name="description"
+    content="Explore Tarangini Packaging’s fictional financial history, revenue, profits, directors and original filings."
+  />
+  <header>
+    <nav>
+      <a class="brand" href="#overview"
+        ><svg width="33" height="34" viewBox="0 0 32 32" aria-hidden="true">
+          <path
+            fill="#6147ee"
+            d="M2 9 16 1 30 9 16 17Z M2 14l14 8 14-8v6l-14 8L2 20Z"
+          />
+          <path fill="#aa9bff" d="M2 14l14 8v6L2 20Z" /></svg
+        >FileSure</a
+      >
+      <div id="links">
+        <a href="#overview">Overview</a><a href="#financials">Financials</a
+        ><a href="#journey">Journey</a><a href="#quality">Data quality</a
+        ><a href="#filings">Filings</a>
+      </div>
+      <div class="switch">
+        <button id="story" aria-pressed="true">Story</button
+        ><button id="analyst" aria-pressed="false">Analyst</button>
+      </div>
+      <button id="theme" aria-label="Toggle dark mode">☾</button>
+      <button
+        id="menu"
+        aria-label="Sections"
+        aria-controls="links"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+    </nav>
+  </header>
+  <main id="overview">
+    <aside hidden id="upload">
+      <b>Analyst view</b> · Exact figures and source checks. JSON stays on this
+      device.
+      <input
+        aria-label="Open JSON"
+        type="file"
+        accept=".json"
+        id="file"
+      /><button id="reset">Restore original</button>
+    </aside>
+    <div id="announce" role="status"></div>
+    <div role="alert" id="error"></div>
+    <div id="content"></div>
+  </main>
+  <dialog aria-label="Filing and financial details">
+    <button id="close" aria-label="Close">×</button>
+    <article></article>
+  </dialog>
+  <script src="data.js"></script>
+  <script src="model.js"></script>
+  <script src="app.js"></script>
+</html>
+
