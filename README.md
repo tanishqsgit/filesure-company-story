@@ -1,6 +1,6 @@
 # FileSure · A company’s story
 
-[Explore the live website](https://tanishqsgit.github.io/filesure-company-story/) · [Test results](qa/RELEASE_REPORT.md) · [Financial audit](qa/FINANCIAL_AUDIT.md) · [User prompts](ai-chats/user-prompts.md)
+[Explore the live website](https://filesure-company-story-alpha-two.vercel.app/) | [GitHub Pages backup](https://tanishqsgit.github.io/filesure-company-story/) · [Test results](qa/RELEASE_REPORT.md) · [Financial audit](qa/FINANCIAL_AUDIT.md) · [User prompts](ai-chats/user-prompts.md)
 
 Tarangini Packaging Private Limited is fictional. The supplied 19 filing rows describe nine financial years, eight sets of usable accounts and a change from an initial loss to a reported ₹1.023 crore profit in FY 2024–25. The site tells that story while keeping every original row available for inspection.
 
