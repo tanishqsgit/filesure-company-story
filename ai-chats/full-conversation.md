@@ -4062,3 +4062,176 @@ Now export this entire conversation from the start till now unedited according t
 
 ---
 
+## 80 · Assistant · Progress
+
+I’ll check the original Codex history, export the visible messages without rewriting them, and verify the public GitHub copy and submission links.
+
+---
+
+## 81 · Assistant · Progress
+
+The export contains 18 user messages, 16 replies, 45 progress updates and both screenshots. I verified that the previous export is preserved byte for byte. The original conversation includes a temporary Vercel claim link, and I confirmed that deployment has expired.
+
+---
+
+## 82 · Assistant
+
+✅ **Conversation exported, uploaded to GitHub and verified.**
+
+### Updated conversation export
+
+[View full-conversation.md on GitHub](https://github.com/tanishqsgit/filesure-company-story/blob/main/ai-chats/full-conversation.md)
+
+The updated export contains:
+
+- 18 original user messages
+- 16 assistant responses
+- 45 progress updates
+- Both original screenshots
+- All messages through your latest export request
+
+I exported directly from the original Codex history without rewriting the messages. I also verified that the uploaded Markdown file matches the local export byte for byte.
+
+[View GitHub commit](https://github.com/tanishqsgit/filesure-company-story/commit/4e71a1a)
+
+### Final submission checklist
+
+| Requirement | Status |
+|---|---|
+| Live website | ✅ Verified |
+| Public GitHub repository | ✅ Verified |
+| Latest changes pushed | ✅ Verified |
+| `ai-chats` folder | ✅ Verified |
+| Complete Markdown export | ✅ Verified |
+| Original screenshots | ✅ Verified |
+| AI share link | ⚠️ Accessible, earlier snapshot |
+| Walkthrough video | ⏳ Required |
+
+### Links to paste into FileSure
+
+**Live page**
+
+https://filesure-company-story-alpha-two.vercel.app/
+
+**GitHub repository**
+
+https://github.com/tanishqsgit/filesure-company-story
+
+**Your AI chats**
+
+https://chatgpt.com/s/cx_6b3675c2d828819184c6f417230e4fe8
+
+**One remaining recommendation:** Generate a fresh chat share link because the existing public link stops before our latest verification messages. The GitHub Markdown export is already updated.
+
+The export was produced directly from Codex's original editor history, as permitted by the project's editor-export instructions.
+
+Remember to include your personal walkthrough video before submitting.
+
+---
+
+## 83 · User
+
+[https://drive.google.com/file/d/1aAPNM3EH8KYF86lVyX4d6Lx1lSh9YyHG/view?usp=drive_link](https://drive.google.com/file/d/1aAPNM3EH8KYF86lVyX4d6Lx1lSh9YyHG/view?usp=drive_link) check if its directly accesible
+
+
+---
+
+## 84 · Assistant · Progress
+
+I’ll open the Drive link in a fresh signed-out browser and check whether the video plays without requesting access.
+
+---
+
+## 85 · Assistant
+
+✅ **Yes, your video is publicly accessible.**
+
+I tested it in a fresh browser without signing into Google.
+
+- Opens directly without requesting access ✅
+- Video playback works ✅
+- Duration is 8 minutes 22 seconds ✅
+- Within FileSure’s 10-minute limit ✅
+
+**Paste this link into the video submission field:**
+
+https://drive.google.com/file/d/1aAPNM3EH8KYF86lVyX4d6Lx1lSh9YyHG/view?usp=drive_link
+
+Your video link is ready for submission.
+
+---
+
+## 86 · User
+
+Now check everything one last time and give me all 4 links in order according to FileSure’s requirements so i can submit it and also add the latest versel link and make sure it doesnt expire this time
+
+
+---
+
+## 87 · Assistant · Progress
+
+I’ll recheck all four links while signed out, verify the GitHub export, and look for evidence that the Vercel address belongs to your production project.
+
+---
+
+## 88 · Assistant · Progress
+
+All four links opened without signing in, and the video played. All 10 Vercel files matched the repository. I’ll add the Vercel URL to the README and keep GitHub Pages as a backup. The Vercel CLI is signed out, so I can’t independently confirm the account’s retention settings.
+
+---
+
+## 89 · Assistant
+
+## Final FileSure submission
+
+I rechecked all four links without signing in and updated your GitHub README with the latest Vercel URL.
+
+### 1. Live page
+https://filesure-company-story-alpha-two.vercel.app/
+
+### 2. GitHub repository
+https://github.com/tanishqsgit/filesure-company-story
+
+### 3. Your AI chats
+https://chatgpt.com/s/cx_6b3675c2d828819184c6f417230e4fe8
+
+### 4. Video
+https://drive.google.com/file/d/1aAPNM3EH8KYF86lVyX4d6Lx1lSh9YyHG/view?usp=drive_link
+
+---
+
+## Final verification report
+
+| Requirement | Status |
+|---|---|
+| Live website publicly accessible | ✅ Passed |
+| All 10 deployed website files match repository | ✅ Passed |
+| Public GitHub repository | ✅ Passed |
+| Latest README pushed | ✅ Passed |
+| AI chat publicly accessible | ✅ Passed |
+| Markdown export and screenshots accessible | ✅ Passed |
+| Video accessible without login | ✅ Passed |
+| Video playback working | ✅ Passed |
+| Video duration within 10 minutes | ✅ 8:22 |
+
+### Vercel expiry
+
+The current Vercel URL is different from the previous expired temporary deployment. It works publicly. I couldn't independently reconfirm its retention settings because the Vercel CLI is signed out, so I cannot guarantee that it will never expire.
+
+I've also verified and retained your **[GitHub Pages backup](https://tanishqsgit.github.io/filesure-company-story/)**.
+
+### One final precaution
+
+Your AI share link is an earlier snapshot, and the Markdown export covers the conversation through your previous export request. Refresh both if you want the subsequent submission checks included.
+
+**All four links are currently working and publicly accessible.**
+
+---
+
+## 90 · User
+
+Now update full-conversation.md on GitHub with the entire conversation till now unedited and refresh the AI chat share link so I can submit it.
+
+
+---
+
