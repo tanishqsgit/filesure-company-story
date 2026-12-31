@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: counts, normalized dates and duplicate
+ok 1 - counts, normalized dates and duplicate
+  ---
+  duration_ms: 1.4397
+  type: 'test'
+  ...
+# Subtest: independent rupee expectations including loss, gap, revision and unusual units
+ok 2 - independent rupee expectations including loss, gap, revision and unusual units
+  ---
+  duration_ms: 0.8495
+  type: 'test'
+  ...
+# Subtest: chronology warning
+ok 3 - chronology warning
+  ---
+  duration_ms: 0.1049
+  type: 'test'
+  ...
+# Subtest: malformed and empty
+ok 4 - malformed and empty
+  ---
+  duration_ms: 0.2801
+  type: 'test'
+  ...
+# Subtest: zero, unknown unit, conflicting records
+ok 5 - zero, unknown unit, conflicting records
+  ---
+  duration_ms: 0.2682
+  type: 'test'
+  ...
+# Subtest: ordering and immutability
+ok 6 - ordering and immutability
+  ---
+  duration_ms: 0.6228
+  type: 'test'
+  ...
+# Subtest: long input
+ok 7 - long input
+  ---
+  duration_ms: 29.8965
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 132.8867

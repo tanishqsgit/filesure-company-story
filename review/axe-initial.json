@@ -1,0 +1,58 @@
+{
+  "story": {
+    "passed": 27,
+    "manual": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ],
+    "issues": [
+      [
+        "link-in-text-block",
+        [
+          "a[href$=\"filings.json\"] Fix any of the following:\n  The link has insufficient color contrast of 1.08:1 with the surrounding text. (Minimum contrast is 3:1, link text: #244dd2, surrounding text: #50617b)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        ]
+      ]
+    ]
+  },
+  "dark": {
+    "passed": 27,
+    "manual": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ],
+    "issues": [
+      [
+        "link-in-text-block",
+        [
+          "a[href$=\"filings.json\"] Fix any of the following:\n  The link has insufficient color contrast of 1.13:1 with the surrounding text. (Minimum contrast is 3:1, link text: #a3bcff, surrounding text: #bbcae2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        ]
+      ]
+    ]
+  },
+  "analyst": {
+    "passed": 27,
+    "manual": [
+      "color-contrast"
+    ],
+    "issues": [
+      [
+        "link-in-text-block",
+        [
+          "a[href$=\"filings.json\"] Fix any of the following:\n  The link has insufficient color contrast of 1.08:1 with the surrounding text. (Minimum contrast is 3:1, link text: #244dd2, surrounding text: #50617b)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        ]
+      ]
+    ]
+  },
+  "dialog": {
+    "passed": 13,
+    "manual": [],
+    "issues": [
+      [
+        "link-in-text-block",
+        [
+          "a[href$=\"filings.json\"] Fix any of the following:\n  The link has insufficient color contrast of 1.08:1 with the surrounding text. (Minimum contrast is 3:1, link text: #244dd2, surrounding text: #50617b)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        ]
+      ]
+    ]
+  }
+}

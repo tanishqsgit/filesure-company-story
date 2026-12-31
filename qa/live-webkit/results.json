@@ -1,0 +1,1434 @@
+{
+  "stage": "live",
+  "engine": "webkit",
+  "errors": [],
+  "tests": [
+    {
+      "id": "01",
+      "fail": [],
+      "ms": 103,
+      "error": "",
+      "numbers": [],
+      "quality": "DATA QUALITYBehind the numbers\n 0 rows received · 0 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "0 unique filings",
+      "story": "No comparable financial results available. No usable financial years.",
+      "cards": [],
+      "towers": 0,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "02",
+      "fail": [],
+      "ms": 37,
+      "error": "Could not load file. Expected a company name and a filings array."
+    },
+    {
+      "id": "03",
+      "fail": [],
+      "ms": 27,
+      "error": "Could not load file. JSON Parse error: Unexpected EOF"
+    },
+    {
+      "id": "04",
+      "fail": [],
+      "ms": 34,
+      "error": "Could not load file. Expected a company name and a filings array."
+    },
+    {
+      "id": "05",
+      "fail": [],
+      "ms": 25,
+      "error": "Could not load file. Expected a company name and a filings array."
+    },
+    {
+      "id": "06",
+      "fail": [],
+      "ms": 37,
+      "error": "Could not load file. Expected a company name and a filings array."
+    },
+    {
+      "id": "07",
+      "fail": [],
+      "ms": 37,
+      "error": "",
+      "numbers": [],
+      "quality": "DATA QUALITYBehind the numbers\n 3 rows received · 0 unique usable filings · 3 items to review\n Review Incomplete rowMissing ID, form or date. Excluded.Row 1 ↗Review Incomplete rowMissing ID, form or date. Excluded.Row 2 ↗Review Incomplete rowMissing ID, form or date. Excluded.Row 3 ↗",
+      "meta": "0 unique filings",
+      "story": "No comparable financial results available. No usable financial years.",
+      "cards": [],
+      "towers": 0,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "08",
+      "fail": [],
+      "ms": 30,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 4 rows received · 1 unique usable filings · 3 items to review\n Review Incomplete rowMissing ID, form or date. Excluded.Row 1 ↗Review Incomplete rowMissing ID, form or date. Excluded.Row 2 ↗Review Incomplete rowMissing ID, form or date. Excluded.Row 3 ↗",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "09",
+      "fail": [],
+      "ms": 53,
+      "error": "",
+      "numbers": [
+        [
+          0,
+          10000,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹0 · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹0 revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹0",
+        "₹10,000",
+        "—",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "10",
+      "fail": [],
+      "ms": 38,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          -15000,
+          -15,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "1 unique filings",
+      "story": "FY 2022–23 closed with a loss of ₹15,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Loss ₹15,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, −₹15,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "−₹15,000",
+        "-15.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "11",
+      "fail": [],
+      "ms": 42,
+      "error": "",
+      "numbers": [
+        [
+          -100000,
+          10000,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 1 items to review\n Review Negative revenueKept the signed amount. Verify adjustments against the source.A2022 ↗",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue −₹1 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · −₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "−₹1 L",
+        "₹10,000",
+        "—",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "12",
+      "fail": [],
+      "ms": 27,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          null,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 1 items to review\n Review Unknown profitInvalid amount or unit. Left blank.A2022 ↗",
+      "meta": "1 unique filings",
+      "story": "No comparable financial results available. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit —\n\n15 Oct 2023 · Accounts · ₹1 L revenue, — result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "—",
+        "—",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "13",
+      "fail": [],
+      "ms": 32,
+      "error": "",
+      "numbers": [
+        [
+          null,
+          10000,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 1 items to review\n Review Unknown revenueInvalid amount or unit. Left blank.A2022 ↗",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23\nAnnual results\n\nRevenue — · Profit ₹10,000\n\n15 Oct 2023 · Accounts · — revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "—",
+        "₹10,000",
+        "—",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "14",
+      "fail": [],
+      "ms": 29,
+      "error": "",
+      "numbers": [
+        [
+          203.45,
+          -8.5,
+          -4.18,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "1 unique filings",
+      "story": "FY 2022–23 closed with a loss of ₹8.5. FY 2022–23\nAnnual results\n\nRevenue ₹203.45 · Loss ₹8.5\n\n15 Oct 2023 · Accounts · ₹203.45 revenue, −₹8.5 result A2022 ↗",
+      "cards": [
+        "₹203.45",
+        "−₹8.5",
+        "-4.18%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "15",
+      "fail": [],
+      "ms": 29,
+      "error": "",
+      "numbers": [
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 2 items to review\n Review Unknown revenueInvalid amount or unit. Left blank.A2022 ↗Review Unknown profitInvalid amount or unit. Left blank.A2022 ↗",
+      "meta": "1 unique filings",
+      "story": "No comparable financial results available. FY 2022–23\nAnnual results\n\nRevenue — · Profit —\n\n15 Oct 2023 · Accounts · — revenue, — result A2022 ↗",
+      "cards": [
+        "—",
+        "—",
+        "—",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "16",
+      "fail": [],
+      "ms": 31,
+      "error": "",
+      "numbers": [
+        [
+          null,
+          10000,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 1 items to review\n Review Unknown revenueInvalid amount or unit. Left blank.A2022 ↗",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23\nAnnual results\n\nRevenue — · Profit ₹10,000\n\n15 Oct 2023 · Accounts · — revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "—",
+        "₹10,000",
+        "—",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "17",
+      "fail": [],
+      "ms": 43,
+      "error": "",
+      "numbers": [
+        [
+          1.01,
+          -1.01,
+          -100,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "1 unique filings",
+      "story": "FY 2022–23 closed with a loss of ₹1.01. FY 2022–23\nAnnual results\n\nRevenue ₹1.01 · Loss ₹1.01\n\n15 Oct 2023 · Accounts · ₹1.01 revenue, −₹1.01 result A2022 ↗",
+      "cards": [
+        "₹1.01",
+        "−₹1.01",
+        "-100.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "18",
+      "fail": [],
+      "ms": 43,
+      "error": "",
+      "numbers": [
+        [
+          10000000,
+          100000,
+          1,
+          null
+        ],
+        [
+          10000000,
+          100000,
+          1,
+          0
+        ],
+        [
+          10000000,
+          100000,
+          1,
+          0
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 3 rows received · 3 unique usable filings · 0 items to review\n Resolved Mixed reporting unitsConverted to rupees before comparison. One lakh = ₹1,00,000 and one crore = ₹1,00,00,000.A2020 ↗ A2021 ↗ A2022 ↗",
+      "meta": "3 unique filings",
+      "story": "Revenue moved from ₹1 Cr in FY 2020–21 to ₹1 Cr in FY 2022–23. The first recorded profit came in FY 2020–21. FY 2022–23 closed with a net profit of ₹1 L. FY 2022–23\nRevenue unchanged\n\nRevenue ₹1 Cr · Profit ₹1 L\n\n15 Oct 2023 · Accounts · ₹1 Cr revenue, ₹1 L result A2022 ↗\nFY 2021–22\nRevenue unchanged\nFY 2020–21\nAnnual results",
+      "cards": [
+        "₹1 Cr",
+        "₹1 L",
+        "1.00%",
+        "1"
+      ],
+      "towers": 3,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "19",
+      "fail": [],
+      "ms": 48,
+      "error": "",
+      "numbers": [
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 2 items to review\n Review Unknown revenueInvalid amount or unit. Left blank.A2022 ↗Review Unknown profitInvalid amount or unit. Left blank.A2022 ↗",
+      "meta": "1 unique filings",
+      "story": "No comparable financial results available. FY 2022–23\nAnnual results\n\nRevenue — · Profit —\n\n15 Oct 2023 · Accounts · — revenue, — result A2022 ↗",
+      "cards": [
+        "—",
+        "—",
+        "—",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "20",
+      "fail": [],
+      "ms": 46,
+      "error": "",
+      "numbers": [
+        [
+          2000000,
+          500000,
+          25,
+          null
+        ],
+        [
+          2000000,
+          -1000000,
+          -50,
+          0
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 2 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "2 unique filings",
+      "story": "Revenue moved from ₹20 L in FY 2021–22 to ₹20 L in FY 2022–23. The first recorded profit came in FY 2021–22. FY 2022–23 closed with a loss of ₹10 L. FY 2022–23\nFrom profit to loss\n\nRevenue ₹20 L · Loss ₹10 L\n\nNet result declined by ₹15 L from the prior year.\n\n15 Oct 2023 · Accounts · ₹20 L revenue, −₹10 L result A2022 ↗\nFY 2021–22\nAnnual results",
+      "cards": [
+        "₹20 L",
+        "−₹10 L",
+        "-50.00%",
+        "1"
+      ],
+      "towers": 2,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "21",
+      "fail": [],
+      "ms": 35,
+      "error": "",
+      "numbers": [
+        [
+          2000000,
+          -1000000,
+          -50,
+          null
+        ],
+        [
+          2000000,
+          500000,
+          25,
+          0
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 2 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "2 unique filings",
+      "story": "Revenue moved from ₹20 L in FY 2021–22 to ₹20 L in FY 2022–23. The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹5 L. FY 2022–23\nFrom loss to profit\n\nRevenue ₹20 L · Profit ₹5 L\n\nNet result improved by ₹15 L from the prior year.\n\n15 Oct 2023 · Accounts · ₹20 L revenue, ₹5 L result A2022 ↗\nFY 2021–22\nAnnual results",
+      "cards": [
+        "₹20 L",
+        "₹5 L",
+        "25.00%",
+        "1"
+      ],
+      "towers": 2,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "22",
+      "fail": [],
+      "ms": 35,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          0,
+          0,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "1 unique filings",
+      "story": "FY 2022–23 closed at break-even. FY 2022–23\nBreak-even\n\nRevenue ₹1 L · Profit ₹0\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹0 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹0",
+        "0.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "23",
+      "fail": [],
+      "ms": 33,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ],
+        [
+          100000,
+          10000,
+          10,
+          0
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 2 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "2 unique filings",
+      "story": "Revenue moved from ₹1 L in FY 2021–22 to ₹1 L in FY 2022–23. The first recorded profit came in FY 2021–22. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nRevenue unchanged\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗\nFY 2021–22\nAnnual results",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 2,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "24",
+      "fail": [],
+      "ms": 42,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 1 unique usable filings · 0 items to review\n Resolved Duplicate filingA2022 appears twice after date normalization. Counted once.A2022 ↗ A2022 ↗",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "25",
+      "fail": [],
+      "ms": 56,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 1 unique usable filings · 0 items to review\n Resolved Mixed date formats15/10/2023 → 2023-10-15 using day/month/year.A2022 ↗Resolved Duplicate filingA2022 appears twice after date normalization. Counted once.A2022 ↗ A2022 ↗",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "26",
+      "fail": [],
+      "ms": 28,
+      "error": "",
+      "numbers": [],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 0 unique usable filings · 1 items to review\n Review Conflicting IDBoth versions excluded.A2022 ↗ A2022 ↗",
+      "meta": "0 unique filings",
+      "story": "No comparable financial results available. No usable financial years.",
+      "cards": [],
+      "towers": 0,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "27",
+      "fail": [],
+      "ms": 25,
+      "error": "",
+      "numbers": [
+        [
+          200000,
+          10000,
+          5,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 2 unique usable filings · 0 items to review\n Resolved FY 2022–23 · Revised accountsA2022 revenue ₹1 L, profit ₹10,000 → B revenue ₹2 L, profit ₹10,000. Used the explicit revision.A2022 ↗ B ↗",
+      "meta": "2 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAccounts revised\n\nRevenue ₹2 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗\n1 Nov 2023 · Revised accounts · ₹2 L revenue, ₹10,000 result B ↗",
+      "cards": [
+        "₹2 L",
+        "₹10,000",
+        "5.00%",
+        "2"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "28",
+      "fail": [],
+      "ms": 42,
+      "error": "",
+      "numbers": [
+        [
+          300000,
+          10000,
+          3.33,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 3 rows received · 3 unique usable filings · 0 items to review\n Resolved FY 2022–23 · Revised accountsA2022 revenue ₹1 L, profit ₹10,000 → B revenue ₹2 L, profit ₹10,000 → C revenue ₹3 L, profit ₹10,000. Used the explicit revision.A2022 ↗ B ↗ C ↗",
+      "meta": "3 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAccounts revised\n\nRevenue ₹3 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗\n1 Nov 2023 · Revised accounts · ₹2 L revenue, ₹10,000 result B ↗\n1 Dec 2023 · Revised accounts · ₹3 L revenue, ₹10,000 result C ↗",
+      "cards": [
+        "₹3 L",
+        "₹10,000",
+        "3.33%",
+        "3"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "29",
+      "fail": [],
+      "ms": 28,
+      "error": "",
+      "numbers": [
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 2 unique usable filings · 1 items to review\n Review Conflicting accountsNo clear revision. Figures withheld.A2022 ↗ B ↗",
+      "meta": "2 unique filings",
+      "story": "No comparable financial results available. FY 2022–23\nNo usable accounts\n\nAccounts unavailable.\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗\n15 Oct 2023 · Accounts · ₹20 revenue, ₹10,000 result B ↗",
+      "cards": [
+        "—",
+        "—",
+        "—",
+        "2"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "30",
+      "fail": [],
+      "ms": 26,
+      "error": "",
+      "numbers": [
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 2 unique usable filings · 1 items to review\n Review Conflicting accountsNo clear revision. Figures withheld.A2022 ↗ B ↗",
+      "meta": "2 unique filings",
+      "story": "No comparable financial results available. FY 2022–23\nNo usable accounts\n\nAccounts unavailable.\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result B ↗",
+      "cards": [
+        "—",
+        "—",
+        "—",
+        "2"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "31",
+      "fail": [],
+      "ms": 44,
+      "error": "",
+      "numbers": [
+        [
+          1840000,
+          -310000,
+          -16.85,
+          null
+        ],
+        [
+          9640000,
+          410000,
+          4.25,
+          423.91
+        ],
+        [
+          21470000,
+          1820000,
+          8.48,
+          122.72
+        ],
+        [
+          19830000,
+          -2260000,
+          -11.4,
+          -7.64
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          41290000,
+          2980000,
+          7.22,
+          null
+        ],
+        [
+          63800000,
+          5400000,
+          8.46,
+          54.52
+        ],
+        [
+          891000,
+          77000,
+          8.64,
+          -98.6
+        ],
+        [
+          112460000,
+          10230000,
+          9.1,
+          12521.77
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 19 rows received · 18 unique usable filings · 3 items to review\n Resolved Mixed date formats29/10/2019 → 2019-10-29 using day/month/year.S1081 ↗Resolved Duplicate filingS1081 appears twice after date normalization. Counted once.S1081 ↗ S1081 ↗Resolved Mixed reporting unitsConverted to rupees before comparison. One lakh = ₹1,00,000 and one crore = ₹1,00,00,000.S1014 ↗ S1042 ↗ S1081 ↗ S1129 ↗ S1166 ↗ S1171 ↗ S1204 ↗ S1239 ↗ S1266 ↗Resolved FY 2021–22 · Revised accountsS1166 revenue ₹4.029 Cr, profit ₹31.5 L → S1171 revenue ₹4.129 Cr, profit ₹29.8 L. Used the explicit revision.S1166 ↗ S1171 ↗Review Repayment precedes registration2019-06-30 comes before 2020-01-20. Same lender and amount, but no loan ID. Both dates retained. Outstanding debt is unknown.S1190 ↗ S1102 ↗Review FY 2020–21 · Missing accountsNo usable accounts supplied. Left a gap and skipped annual comparisons across it.S1131 ↗ S1130 ↗Review FY 2023–24 · Check the unit8.91 lakhs in revenue between ₹6.38 Cr and ₹11.246 Cr. A possible unit error affects both annual comparisons. Kept revenue and profit as filed.S1204 ↗ S1239 ↗ S1266 ↗",
+      "meta": "Incorporated 11 Jul 2016   ·   18 unique filings",
+      "story": "Revenue grew from ₹18.4 L in FY 2016–17 to ₹11.246 Cr in FY 2024–25. The first recorded profit came in FY 2017–18. FY 2024–25 closed with a net profit of ₹1.023 Cr. Check FY 2023–24 units ↗ FY 2024–25\nRevenue rebounds from a low base\n\nRevenue ₹11.246 Cr · Profit ₹1.023 Cr\n\n30 Oct 2025 · Accounts · ₹11.246 Cr revenue, ₹1.023 Cr result S1266 ↗\nFY 2023–24\nSharp decline needs a unit check\nFY 2022–23\nRevenue rose 54.52%\nFY 2021–22\nAccounts revised\nFY 2020–21\nBoard membership changes\nFY 2019–20\nFrom profit to loss\nFY 2018–19\nNew shares issued\nFY 2017–18\nFrom loss to profit\nFY 2016–17\nCompany incorporated",
+      "cards": [
+        "₹11.246 Cr",
+        "₹1.023 Cr",
+        "9.10%",
+        "1"
+      ],
+      "towers": 9,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "32",
+      "fail": [],
+      "ms": 38,
+      "error": "",
+      "numbers": [],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 0 unique usable filings · 1 items to review\n Review Invalid dateExcluded from chronology.A2022 ↗",
+      "meta": "0 unique filings",
+      "story": "No comparable financial results available. No usable financial years.",
+      "cards": [],
+      "towers": 0,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "33",
+      "fail": [],
+      "ms": 22,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 1 unique usable filings · 1 items to review\n Review Invalid dateExcluded from chronology.A2021 ↗",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n29 Feb 2024 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "34",
+      "fail": [],
+      "ms": 26,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 2 unique usable filings · 1 items to review\n Review FY 2021–22 · Missing accountsNo usable accounts supplied. Left a gap and skipped annual comparisons across it.",
+      "meta": "2 unique filings",
+      "story": "Revenue moved from ₹1 L in FY 2020–21 to ₹1 L in FY 2022–23. The first recorded profit came in FY 2020–21. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗\nFY 2021–22\nNo usable accounts\nFY 2020–21\nAnnual results",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 3,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "35",
+      "fail": [],
+      "ms": 27,
+      "error": "",
+      "numbers": [],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 0 unique usable filings · 1 items to review\n Review Invalid reporting periodExcluded from yearly results.A2022 ↗",
+      "meta": "0 unique filings",
+      "story": "No comparable financial results available. No usable financial years.",
+      "cards": [],
+      "towers": 0,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "36",
+      "fail": [],
+      "ms": 22,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 1 items to review\n Review Future filing dateThis date is after today (UTC). Check the date before relying on the entry.A2022 ↗",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n10 Oct 2099 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "37",
+      "fail": [],
+      "ms": 41,
+      "error": "",
+      "numbers": [
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 2 rows received · 2 unique usable filings · 2 items to review\n Review Repayment precedes registration2019-06-30 comes before 2020-01-20. Same lender and amount, but no loan ID. Both dates retained. Outstanding debt is unknown.S1190 ↗ S1102 ↗Review FY 2019–20 · Missing accountsNo usable accounts supplied. Left a gap and skipped annual comparisons across it.S1190 ↗ S1102 ↗",
+      "meta": "2 unique filings",
+      "story": "No comparable financial results available. FY 2019–20\nNo usable accounts\n\nAccounts unavailable.\n\n30 Jun 2019 · Loan repaid · Sample Bank · ₹1.2 Cr S1190 ↗\n20 Jan 2020 · Loan registered · Sample Bank · ₹1.2 Cr S1102 ↗",
+      "cards": [
+        "—",
+        "—",
+        "—",
+        "2"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "38",
+      "fail": [],
+      "ms": 22,
+      "error": "",
+      "numbers": [
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 4 rows received · 4 unique usable filings · 4 items to review\n Review Director conflictAppointment repeats a recorded membership. Verify identity.1 ↗Review Director conflictNo matching active appointment in these records. Earlier history may be missing.2 ↗Review Director conflictNo matching active appointment in these records. Earlier history may be missing.3 ↗Review FY 2023–24 · Missing accountsNo usable accounts supplied. Left a gap and skipped annual comparisons across it.0 ↗ 1 ↗ 2 ↗ 3 ↗",
+      "meta": "4 unique filings",
+      "story": "No comparable financial results available. FY 2023–24\nBoard membership changes\n\nAccounts unavailable.\n\n1 Jun 2023 · A joined the board 0 ↗\n2 Jun 2023 · A joined the board 1 ↗\n3 Jun 2023 · B left the board 2 ↗\n4 Jun 2023 · B left the board 3 ↗",
+      "cards": [
+        "—",
+        "—",
+        "—",
+        "4"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "39",
+      "fail": [],
+      "ms": 29,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 1 items to review\n Review Long filing intervalMore than two years after the reporting period ended. Kept the original FY. This timing check does not establish a violation.A2022 ↗",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n1 Jun 2026 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "40",
+      "fail": [],
+      "ms": 35,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "41",
+      "fail": [],
+      "ms": 27,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "42",
+      "fail": [],
+      "ms": 42,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "43",
+      "fail": [],
+      "ms": 44,
+      "error": "",
+      "numbers": [
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 1 rows received · 1 unique usable filings · 0 items to review\n No issues detected by these checks.",
+      "meta": "1 unique filings",
+      "story": "The first recorded profit came in FY 2022–23. FY 2022–23 closed with a net profit of ₹10,000. FY 2022–23\nAnnual results\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Oct 2023 · Accounts · ₹1 L revenue, ₹10,000 result A2022 ↗",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1"
+      ],
+      "towers": 1,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "44",
+      "fail": [],
+      "ms": 161,
+      "error": "",
+      "numbers": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 5000 rows received · 5000 unique usable filings · 15 items to review\n Review FY 2009–10 · Missing accountsNo usable accounts supplied. Left a gap and skipped annual comparisons across it.R0 ↗ R60 ↗ R120 ↗ R180 ↗ R240 ↗ R300 ↗ R360 ↗ R420 ↗ R480 ↗ R540 ↗ R600 ↗ R660 ↗ R720 ↗ R780 ↗ R840 ↗ R900 ↗ R960 ↗ R1020 ↗ R1080 ↗ R1140 ↗ R1200 ↗ R1260 ↗ R1320 ↗ R1380 ↗ R1440 ↗ R1500 ↗ R1560 ↗ R1620 ↗ R1680 ↗ R1740 ↗ R1800 ↗ R1860 ↗ R1920 ↗ R1980 ↗ R2040 ↗ R2100 ↗ R2160 ↗ R2220 ↗ R2280 ↗ R2340 ↗ R2400 ↗ R2460 ↗ R2520 ↗ R2580 ↗ R2640 ↗ R2700 ↗ R2760 ↗ R2820 ↗ R2880 ↗ R2940 ↗ R3000 ↗ R3060 ↗ R3120 ↗ R3180 ↗ R3240 ↗ R3300 ↗ R3360 ↗ R3420 ↗ R3480 ↗ R3540 ↗ R3600 ↗ R3660 ↗ R3720 ↗ R3780 ↗ R3840 ↗ R3900 ↗ R3960 ↗ R4020 ↗ R4080 ↗ R4140 ↗ R4200 ↗ R4260 ↗ R4320 ↗ R4380 ↗ R4440 ↗ R4500 ↗ R4560 ↗ R4620 ↗ R4680 ↗ R4740 ↗ R4800 ↗ R4860 ↗ R4920 ↗ R4980 ↗Review FY 2010–11 · Missing accountsNo usable accounts supplied. Left a gap and skipped annual comparisons across it.R15 ↗ R75 ↗ R135 ↗ R195 ↗ R255 ↗ R315 ↗ R375 ↗ R435 ↗ R495 ↗ R555 ↗ R615 ↗ R675 ↗ R735 ↗ R795 ↗ R855 ↗ R915 ↗ R975 ↗ R1035 ↗ R1095 ↗ R1155 ↗ R1215 ↗ R1275 ↗ R1335 ↗ R1395 ↗ R1455 ↗ R1515 ↗ R1575 ↗ R1635 ↗ R1695 ↗ R1755 ↗ R1815 ↗ R1875 ↗ R1935 ↗ R1995 ↗ R2055 ↗ R2115 ↗ R2175 ↗ R2235 ↗ R2295 ↗ R2355 ↗ R2415 ↗ R2475 ↗ R2535 ↗ R2595 ↗ R2655 ↗ R2715 ↗ R2775 ↗ R2835 ↗ R2895 ↗ R2955 ↗ R3015 ↗ R3075 ↗ R3135 ↗ R3195 ↗ R3255 ↗ R3315 ↗ R3375 ↗ R3435 ↗ R3495 ↗ R3555 ↗ R3615 ↗ R3675 ↗ R3735 ↗ R3795 ↗ R3855 ↗ R3915 ↗ R3975 ↗ R4035 ↗ R4095 ↗ R4155 ↗ R4215 ↗ R4275 ↗ R4335 ↗ R4395 ↗ R4455 ↗ R4515 ↗ R4575 ↗ R4635 ↗ R4695 ↗ ",
+      "meta": "5000 unique filings",
+      "story": "The first recorded profit came in FY 2024–25. FY 2024–25 closed with a net profit of ₹10,000. FY 2024–25\nNew shares issued\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Jun 2024 · Raised ₹12,900 through 129 shares R29 ↗\n15 Jun 2024 · Raised ₹18,900 through 189 shares R89 ↗\n15 Jun 2024 · Raised ₹24,900 through 249 shares R149 ↗\n15 Jun 2024 · Raised ₹30,900 through 309 shares R209 ↗\n15 Jun 2024 · Raised ₹36,900 through 369 shares R269 ↗\n15 Jun 2024 · Raised ₹42,900 through 429 shares R329 ↗\n15 Jun 2024 · Raised ₹48,900 through 489 shares R389 ↗\n15 Jun 2024 · Raised ₹54,900 through 549 shares R449 ↗\n1",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "250"
+      ],
+      "towers": 9,
+      "overflow": false,
+      "invalid": false
+    },
+    {
+      "id": "45",
+      "fail": [],
+      "ms": 563,
+      "error": "",
+      "numbers": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          100000,
+          10000,
+          10,
+          null
+        ]
+      ],
+      "quality": "DATA QUALITYBehind the numbers\n 25000 rows received · 25000 unique usable filings · 15 items to review\n Review FY 2009–10 · Missing accountsNo usable accounts supplied. Left a gap and skipped annual comparisons across it.R0 ↗ R60 ↗ R120 ↗ R180 ↗ R240 ↗ R300 ↗ R360 ↗ R420 ↗ R480 ↗ R540 ↗ R600 ↗ R660 ↗ R720 ↗ R780 ↗ R840 ↗ R900 ↗ R960 ↗ R1020 ↗ R1080 ↗ R1140 ↗ R1200 ↗ R1260 ↗ R1320 ↗ R1380 ↗ R1440 ↗ R1500 ↗ R1560 ↗ R1620 ↗ R1680 ↗ R1740 ↗ R1800 ↗ R1860 ↗ R1920 ↗ R1980 ↗ R2040 ↗ R2100 ↗ R2160 ↗ R2220 ↗ R2280 ↗ R2340 ↗ R2400 ↗ R2460 ↗ R2520 ↗ R2580 ↗ R2640 ↗ R2700 ↗ R2760 ↗ R2820 ↗ R2880 ↗ R2940 ↗ R3000 ↗ R3060 ↗ R3120 ↗ R3180 ↗ R3240 ↗ R3300 ↗ R3360 ↗ R3420 ↗ R3480 ↗ R3540 ↗ R3600 ↗ R3660 ↗ R3720 ↗ R3780 ↗ R3840 ↗ R3900 ↗ R3960 ↗ R4020 ↗ R4080 ↗ R4140 ↗ R4200 ↗ R4260 ↗ R4320 ↗ R4380 ↗ R4440 ↗ R4500 ↗ R4560 ↗ R4620 ↗ R4680 ↗ R4740 ↗ R4800 ↗ R4860 ↗ R4920 ↗ R4980 ↗ R5040 ↗ R5100 ↗ R5160 ↗ R5220 ↗ R5280 ↗ R5340 ↗ R5400 ↗ R5460 ↗ R5520 ↗ R5580 ↗ R5640 ↗ R5700 ↗ R5760 ↗ R5820 ↗ R5880 ↗ R5940 ↗ R6000 ↗ R6060 ↗ R6120 ↗ R6180 ↗ R6240 ↗ R6300 ↗ R6360 ↗ R6420 ↗ R6480 ↗ R6540 ↗ R6600 ↗ R6660 ↗ R6720 ↗ R6780 ↗ R6840 ↗ R6900 ↗ R6960 ↗ R7020 ↗ R7080 ↗ R7140 ↗ R7200 ↗ R7260 ↗ R7320 ↗ R7380 ↗ R7440 ↗ R7500 ↗ R7560 ↗ R7620 ↗ R7680 ↗ R7740 ↗ R7800 ↗ R7860 ↗ R7920 ↗ R7980 ↗ R8040 ↗ R8100 ↗ R8160 ↗ R8220 ↗ R8280 ↗ R8340 ↗ R8400 ↗ R8460 ↗ R8520 ↗ R8580 ↗ R8640 ↗ R8700 ↗ R8760 ↗ R8820 ↗ R8880 ↗ R8940 ↗ R9000 ↗ R9060 ↗ R9120 ↗ R9180 ↗ R9240 ↗ R9300 ↗ R9360 ↗ R9420 ↗ R9480 ↗ R9540 ↗ R9600 ↗ R9660 ↗ R9720 ↗ R9780 ↗ R9840 ↗ R9900 ↗ R9960 ↗ R10020 ↗ R10080 ↗ R10140 ↗ R10200 ↗ R10260 ↗ R10320 ↗ R10380 ↗ ",
+      "meta": "25000 unique filings",
+      "story": "The first recorded profit came in FY 2024–25. FY 2024–25 closed with a net profit of ₹10,000. FY 2024–25\nNew shares issued\n\nRevenue ₹1 L · Profit ₹10,000\n\n15 Jun 2024 · Raised ₹12,900 through 129 shares R29 ↗\n15 Jun 2024 · Raised ₹18,900 through 189 shares R89 ↗\n15 Jun 2024 · Raised ₹24,900 through 249 shares R149 ↗\n15 Jun 2024 · Raised ₹30,900 through 309 shares R209 ↗\n15 Jun 2024 · Raised ₹36,900 through 369 shares R269 ↗\n15 Jun 2024 · Raised ₹42,900 through 429 shares R329 ↗\n15 Jun 2024 · Raised ₹48,900 through 489 shares R389 ↗\n15 Jun 2024 · Raised ₹54,900 through 549 shares R449 ↗\n1",
+      "cards": [
+        "₹1 L",
+        "₹10,000",
+        "10.00%",
+        "1250"
+      ],
+      "towers": 9,
+      "overflow": false,
+      "invalid": false
+    }
+  ],
+  "flows": {
+    "invalid then valid": true,
+    "3D order and gap": true,
+    "tap": true,
+    "arrows": true,
+    "keyboard focus": true,
+    "chart": true,
+    "measures": true,
+    "units": true,
+    "modal": true,
+    "filters": true,
+    "refresh": true
+  },
+  "widths": {
+    "320": {
+      "overflow": 0,
+      "dark": true,
+      "navHidden": 0
+    },
+    "375": {
+      "overflow": 0,
+      "dark": true,
+      "navHidden": 0
+    },
+    "390": {
+      "overflow": 0,
+      "dark": true,
+      "navHidden": 0
+    },
+    "430": {
+      "overflow": 0,
+      "dark": true,
+      "navHidden": 0
+    },
+    "768": {
+      "overflow": 0,
+      "dark": true,
+      "navHidden": 0
+    },
+    "1024": {
+      "overflow": 0,
+      "dark": true,
+      "navHidden": 0
+    },
+    "1280": {
+      "overflow": 0,
+      "dark": true,
+      "navHidden": 0
+    },
+    "1440": {
+      "overflow": 0,
+      "dark": true,
+      "navHidden": 0
+    },
+    "1920": {
+      "overflow": 0,
+      "dark": true,
+      "navHidden": 0
+    }
+  },
+  "version": "26.5",
+  "loadMs": 1469,
+  "original": [
+    [
+      "2016–17",
+      "₹18,40,000",
+      "−₹3,10,000",
+      "-16.85%",
+      "—",
+      "S1014 ↗"
+    ],
+    [
+      "2017–18",
+      "₹96,40,000",
+      "₹4,10,000",
+      "4.25%",
+      "423.91%",
+      "S1042 ↗"
+    ],
+    [
+      "2018–19",
+      "₹2,14,70,000",
+      "₹18,20,000",
+      "8.48%",
+      "122.72%",
+      "S1081 ↗"
+    ],
+    [
+      "2019–20",
+      "₹1,98,30,000",
+      "−₹22,60,000",
+      "-11.40%",
+      "-7.64%",
+      "S1129 ↗"
+    ],
+    [
+      "2020–21",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+    ],
+    [
+      "2021–22",
+      "₹4,12,90,000",
+      "₹29,80,000",
+      "7.22%",
+      "—",
+      "S1171 ↗"
+    ],
+    [
+      "2022–23",
+      "₹6,38,00,000",
+      "₹54,00,000",
+      "8.46%",
+      "54.52%",
+      "S1204 ↗"
+    ],
+    [
+      "2023–24 ⚠",
+      "₹8,91,000",
+      "₹77,000",
+      "8.64%",
+      "-98.60%",
+      "S1239 ↗"
+    ],
+    [
+      "2024–25 ⚠",
+      "₹11,24,60,000",
+      "₹1,02,30,000",
+      "9.10%",
+      "12521.77%",
+      "S1266 ↗"
+    ]
+  ],
+  "audit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

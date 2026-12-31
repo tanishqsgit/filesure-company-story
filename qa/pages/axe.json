@@ -1,0 +1,30 @@
+{
+  "story": {
+    "passed": 28,
+    "manual": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ],
+    "issues": []
+  },
+  "dark": {
+    "passed": 28,
+    "manual": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ],
+    "issues": []
+  },
+  "analyst": {
+    "passed": 28,
+    "manual": [
+      "color-contrast"
+    ],
+    "issues": []
+  },
+  "dialog": {
+    "passed": 14,
+    "manual": [],
+    "issues": []
+  }
+}

@@ -1,0 +1,441 @@
+[
+  {
+    "path": "fixtures/01-empty-filings.json",
+    "expect": "Empty state",
+    "values": []
+  },
+  {
+    "path": "fixtures/02-empty-object.json",
+    "expect": "Reject and preserve last valid view",
+    "values": null,
+    "reject": true
+  },
+  {
+    "path": "fixtures/03-invalid-json.json",
+    "expect": "Reject and preserve last valid view",
+    "values": null,
+    "reject": true
+  },
+  {
+    "path": "fixtures/04-null-filings.json",
+    "expect": "Reject and preserve last valid view",
+    "values": null,
+    "reject": true
+  },
+  {
+    "path": "fixtures/05-wrong-root-type.json",
+    "expect": "Reject and preserve last valid view",
+    "values": null,
+    "reject": true
+  },
+  {
+    "path": "fixtures/06-missing-company.json",
+    "expect": "Reject and preserve last valid view",
+    "values": null,
+    "reject": true
+  },
+  {
+    "path": "fixtures/07-invalid-records.json",
+    "expect": "Exclude invalid rows",
+    "values": [],
+    "warn": "Incomplete"
+  },
+  {
+    "path": "fixtures/08-mixed-valid-invalid.json",
+    "expect": "Retain valid account",
+    "values": [
+      [
+        100000,
+        10000
+      ]
+    ],
+    "warn": "Incomplete"
+  },
+  {
+    "path": "fixtures/09-zero-revenue.json",
+    "expect": "No margin on zero",
+    "values": [
+      [
+        0,
+        10000
+      ]
+    ]
+  },
+  {
+    "path": "fixtures/10-negative-profit.json",
+    "expect": "Show loss",
+    "values": [
+      [
+        100000,
+        -15000
+      ]
+    ]
+  },
+  {
+    "path": "fixtures/11-negative-revenue.json",
+    "expect": "Preserve negative revenue with review",
+    "values": [
+      [
+        -100000,
+        10000
+      ]
+    ],
+    "warn": "negative revenue"
+  },
+  {
+    "path": "fixtures/12-missing-profit.json",
+    "expect": "Missing value blank",
+    "values": [
+      [
+        100000,
+        null
+      ]
+    ],
+    "warn": "Unknown profit"
+  },
+  {
+    "path": "fixtures/13-missing-revenue.json",
+    "expect": "Missing value blank",
+    "values": [
+      [
+        null,
+        10000
+      ]
+    ],
+    "warn": "Unknown revenue"
+  },
+  {
+    "path": "fixtures/14-numeric-strings.json",
+    "expect": "Parse decimal strings",
+    "values": [
+      [
+        203.45,
+        -8.5
+      ]
+    ]
+  },
+  {
+    "path": "fixtures/15-invalid-numbers.json",
+    "expect": "Reject text",
+    "values": [
+      [
+        null,
+        null
+      ]
+    ],
+    "warn": "Unknown"
+  },
+  {
+    "path": "fixtures/16-extremely-large-values.json",
+    "expect": "Withhold unsafe number",
+    "values": [
+      [
+        null,
+        10000
+      ]
+    ],
+    "warn": "Unknown"
+  },
+  {
+    "path": "fixtures/17-decimal-precision.json",
+    "expect": "Round half paise away from zero",
+    "values": [
+      [
+        1.01,
+        -1.01
+      ]
+    ]
+  },
+  {
+    "path": "fixtures/18-mixed-units.json",
+    "expect": "Equivalent units, zero growth",
+    "values": [
+      [
+        10000000,
+        100000
+      ],
+      [
+        10000000,
+        100000
+      ],
+      [
+        10000000,
+        100000
+      ]
+    ],
+    "avoid": "rose 0.00%"
+  },
+  {
+    "path": "fixtures/19-unknown-unit.json",
+    "expect": "Unsupported unit blank",
+    "values": [
+      [
+        null,
+        null
+      ]
+    ],
+    "warn": "Unknown"
+  },
+  {
+    "path": "fixtures/20-profit-to-loss.json",
+    "expect": "Describe ₹15 lakh change",
+    "values": [
+      [
+        2000000,
+        500000
+      ],
+      [
+        2000000,
+        -1000000
+      ]
+    ],
+    "need": "₹15 L"
+  },
+  {
+    "path": "fixtures/21-loss-to-profit.json",
+    "expect": "Describe ₹15 lakh change",
+    "values": [
+      [
+        2000000,
+        -1000000
+      ],
+      [
+        2000000,
+        500000
+      ]
+    ],
+    "need": "₹15 L"
+  },
+  {
+    "path": "fixtures/22-zero-profit.json",
+    "expect": "Break-even",
+    "values": [
+      [
+        100000,
+        0
+      ]
+    ],
+    "need": "break"
+  },
+  {
+    "path": "fixtures/23-identical-financial-years.json",
+    "expect": "Unchanged revenue",
+    "values": [
+      [
+        100000,
+        10000
+      ],
+      [
+        100000,
+        10000
+      ]
+    ],
+    "avoid": "rose 0.00%"
+  },
+  {
+    "path": "fixtures/24-exact-duplicate.json",
+    "expect": "Count once",
+    "values": [
+      [
+        100000,
+        10000
+      ]
+    ],
+    "warn": "Duplicate",
+    "count": 1
+  },
+  {
+    "path": "fixtures/25-duplicate-different-date-format.json",
+    "expect": "Count once",
+    "values": [
+      [
+        100000,
+        10000
+      ]
+    ],
+    "warn": "Duplicate",
+    "count": 1
+  },
+  {
+    "path": "fixtures/26-conflicting-filing-id.json",
+    "expect": "Exclude conflicting IDs",
+    "values": [],
+    "warn": "Conflicting ID"
+  },
+  {
+    "path": "fixtures/27-revised-accounts.json",
+    "expect": "Use explicit revision",
+    "values": [
+      [
+        200000,
+        10000
+      ]
+    ],
+    "warn": "Revised"
+  },
+  {
+    "path": "fixtures/28-multiple-revisions.json",
+    "expect": "Select newest revision",
+    "values": [
+      [
+        300000,
+        10000
+      ]
+    ]
+  },
+  {
+    "path": "fixtures/29-conflicting-accounts.json",
+    "expect": "Withhold ambiguous amounts",
+    "values": [
+      [
+        null,
+        null
+      ]
+    ],
+    "warn": "Conflicting"
+  },
+  {
+    "path": "fixtures/30-different-id-same-content.json",
+    "expect": "Preserve both IDs and flag ambiguity",
+    "values": [
+      [
+        null,
+        null
+      ]
+    ],
+    "warn": "Conflicting"
+  },
+  {
+    "path": "fixtures/31-reversed-record-order.json",
+    "expect": "Same financial values as supplied file",
+    "values": null,
+    "count": 18
+  },
+  {
+    "path": "fixtures/32-invalid-calendar-date.json",
+    "expect": "Exclude impossible date",
+    "values": [],
+    "warn": "Invalid date"
+  },
+  {
+    "path": "fixtures/33-leap-year.json",
+    "expect": "Keep valid leap day",
+    "values": [
+      [
+        100000,
+        10000
+      ]
+    ],
+    "warn": "Invalid date"
+  },
+  {
+    "path": "fixtures/34-missing-financial-year.json",
+    "expect": "Gap with no growth",
+    "values": [
+      [
+        100000,
+        10000
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        100000,
+        10000
+      ]
+    ],
+    "warn": "Missing accounts"
+  },
+  {
+    "path": "fixtures/35-incorrect-financial-year.json",
+    "expect": "Exclude invalid FY",
+    "values": [],
+    "warn": "Invalid reporting"
+  },
+  {
+    "path": "fixtures/36-future-filings.json",
+    "expect": "Flag future date",
+    "values": null,
+    "warn": "future"
+  },
+  {
+    "path": "fixtures/37-loan-before-registration.json",
+    "expect": "Warn, do not infer balance",
+    "values": null,
+    "warn": "Repayment precedes"
+  },
+  {
+    "path": "fixtures/38-director-conflicts.json",
+    "expect": "Review duplicate board changes",
+    "values": null,
+    "warn": "director conflict"
+  },
+  {
+    "path": "fixtures/39-filing-year-mismatch.json",
+    "expect": "Use original FY and flag long reporting interval",
+    "values": [
+      [
+        100000,
+        10000
+      ]
+    ],
+    "warn": "interval"
+  },
+  {
+    "path": "fixtures/40-long-company-name.json",
+    "expect": "Render name literally and fit screen",
+    "values": [
+      [
+        100000,
+        10000
+      ]
+    ],
+    "companyText": "TaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTaranginiTarangini"
+  },
+  {
+    "path": "fixtures/41-multilingual-company.json",
+    "expect": "Render name literally and fit screen",
+    "values": [
+      [
+        100000,
+        10000
+      ]
+    ],
+    "companyText": "पैकेजिंग · తెలుగు · India"
+  },
+  {
+    "path": "fixtures/42-special-characters.json",
+    "expect": "Render name literally and fit screen",
+    "values": [
+      [
+        100000,
+        10000
+      ]
+    ],
+    "companyText": "<b>Sample</b> & \"Co\""
+  },
+  {
+    "path": "fixtures/43-single-year.json",
+    "expect": "Render name literally and fit screen",
+    "values": [
+      [
+        100000,
+        10000
+      ]
+    ],
+    "companyText": "Single"
+  },
+  {
+    "path": "fixtures/44-large-dataset.json",
+    "expect": "Preserve and paginate all records",
+    "values": null,
+    "count": 5000
+  },
+  {
+    "path": "fixtures/45-extreme-dataset.json",
+    "expect": "Preserve and paginate all records",
+    "values": null,
+    "count": 25000
+  }
+]
